@@ -1,0 +1,6 @@
+# config.py
+DATABASE = 'ph_log.db'
+SERIAL_PORT = '/dev/ttyUSB1'
+ACTUATOR_SERIAL_PORT = '/dev/ttyUSB0'
+BAUD_RATE = 115200
+PUSHBULLET_ACCESS_TOKEN = "o.dXSexz1t1ZQ7Xty6kPWy3gijbTGmNgTM"
